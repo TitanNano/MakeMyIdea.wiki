@@ -1,7 +1,7 @@
 ##Auth-Flows
 
-Collection Name: auth-flows
-Model: AuthFlow
+- **Collection Name:** auth-flows
+- **Model:** AuthFlow
 
 ```javascript
 {
