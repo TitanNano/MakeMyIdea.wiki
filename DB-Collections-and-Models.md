@@ -10,3 +10,16 @@
     expires : {number}
     accessToken : {string}
 }
+
+##Projects
+
+- **Collection Name:** projects
+- **Model:** Project
+
+```javascript
+{
+    title : {string},
+    categories : [{string}],
+    description : {string}
+    ...
+}
