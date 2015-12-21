@@ -22,6 +22,6 @@
     title : {string},
     categories : [{string}],
     description : {string}
-    ...
+    members : [count : {number}, job : {string}, current : [{user}]
 }
 ```
