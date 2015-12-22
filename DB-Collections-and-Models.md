@@ -21,7 +21,8 @@
 {
     title : {string},
     categories : {string[]},
-    description : {string}
-    members : [{count : {number}, type : {string}, users : {User[]}}]
+    description : {string},
+    picture: {string},
+    members : [{count : {number}, type : {string}, users : {string[]}}]
 }
 ```
