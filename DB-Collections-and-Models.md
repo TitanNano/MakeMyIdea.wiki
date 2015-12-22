@@ -20,8 +20,8 @@
 ```javascript
 {
     title : {string},
-    categories : [{string}],
+    categories : {string[]},
     description : {string}
-    members : [{count : {number}, type : {string}, users : [{User}]}]
+    members : [{count : {number}, type : {string}, users : {User[]}}]
 }
 ```
