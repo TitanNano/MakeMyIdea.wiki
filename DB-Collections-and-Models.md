@@ -23,6 +23,8 @@
     categories : {string[]},
     description : {string},
     picture: {string},
-    members : [{count : {number}, type : {string}, users : {string[]}}]
+    members : [{count : {number}, type : {string}, users : {string[]}}],
+    owner : {string},
+    finished : {boolean}
 }
 ```
